@@ -60,6 +60,10 @@ int main(void)
     while(1)
     {
         if(BTN_IS_ON(BTN1)) LED_ON(LED1); else LED_OFF(LED1);
+        if(BTN_IS_ON(BTN2)) LED_ON(LED2); else LED_OFF(LED2);
+        if(BTN_IS_ON(BTN3)) LED_ON(LED3); else LED_OFF(LED3);
+        if(BTN_IS_ON(BTN4)) LED_ON(LED4); else LED_OFF(LED4);
+        if(BTN_IS_ON(BTN5)) LED_ON(LED5); else LED_OFF(LED5);
 
         if(BTN_IS_ON(BTN1) || BTN_IS_ON(BTN2) || BTN_IS_ON(BTN3) || BTN_IS_ON(BTN4) || BTN_IS_ON(BTN5)) BUZZ_ON; 
         else BUZZ_OFF;
