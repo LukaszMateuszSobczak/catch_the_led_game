@@ -60,7 +60,7 @@ Download and install:
 
 1. Clone or download the project:
 ```bash
-git clone <https://github.com/LukaszMateuszSobczak/catch_the_led_game>
+git clone https://github.com/LukaszMateuszSobczak/catch_the_led_game
 cd catche_the_led
 ```
 
